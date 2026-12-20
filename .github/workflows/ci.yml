@@ -5,4 +5,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: test ! -f .ci-fail && echo ok
+      - run: exit 1
